@@ -1,0 +1,122 @@
+# ============================================================================
+# Clinical Reference Ranges for Patient Vital Signs
+# ============================================================================
+# Sources: AHA Guidelines, WHO standards, clinical textbooks
+# These ranges are used for data generation and physiological plausibility checks.
+
+# Normal resting ranges by patient category
+patient_categories:
+  healthy_adult:
+    age_range: [25, 45]
+    hr: {mean: 75, std: 8, min: 55, max: 100}
+    spo2: {mean: 98, std: 0.8, min: 95, max: 100}
+    sbp: {mean: 120, std: 10, min: 100, max: 140}
+    dbp: {mean: 80, std: 7, min: 60, max: 90}
+
+  cardiac_patient:
+    age_range: [50, 75]
+    hr: {mean: 85, std: 15, min: 40, max: 150}
+    spo2: {mean: 94, std: 2.0, min: 88, max: 99}
+    sbp: {mean: 135, std: 20, min: 90, max: 180}
+    dbp: {mean: 85, std: 12, min: 55, max: 110}
+
+  respiratory_distress:
+    age_range: [30, 70]
+    hr: {mean: 110, std: 12, min: 85, max: 140}
+    spo2: {mean: 88, std: 4.0, min: 70, max: 96}
+    sbp: {mean: 100, std: 15, min: 75, max: 140}
+    dbp: {mean: 65, std: 10, min: 45, max: 90}
+
+  trauma_patient:
+    age_range: [20, 55]
+    hr: {mean: 115, std: 12, min: 90, max: 150}
+    spo2: {mean: 92, std: 3.0, min: 80, max: 98}
+    sbp: {mean: 95, std: 15, min: 60, max: 130}
+    dbp: {mean: 60, std: 10, min: 35, max: 85}
+
+  elderly_stable:
+    age_range: [65, 85]
+    hr: {mean: 68, std: 8, min: 50, max: 90}
+    spo2: {mean: 95, std: 1.5, min: 90, max: 99}
+    sbp: {mean: 145, std: 15, min: 115, max: 185}
+    dbp: {mean: 82, std: 8, min: 65, max: 100}
+
+  pediatric:
+    age_range: [2, 12]
+    hr: {mean: 120, std: 15, min: 80, max: 170}
+    spo2: {mean: 97, std: 1.0, min: 93, max: 100}
+    sbp: {mean: 95, std: 8, min: 75, max: 115}
+    dbp: {mean: 60, std: 6, min: 45, max: 75}
+
+  hypertensive_crisis:
+    age_range: [45, 75]
+    hr: {mean: 95, std: 12, min: 70, max: 130}
+    spo2: {mean: 95, std: 2.0, min: 88, max: 99}
+    sbp: {mean: 190, std: 20, min: 160, max: 250}
+    dbp: {mean: 115, std: 12, min: 95, max: 140}
+
+  sepsis_patient:
+    age_range: [30, 70]
+    hr: {mean: 120, std: 15, min: 90, max: 160}
+    spo2: {mean: 91, std: 3.0, min: 80, max: 97}
+    sbp: {mean: 85, std: 15, min: 55, max: 115}
+    dbp: {mean: 50, std: 10, min: 30, max: 70}
+
+  asthma_exacerbation:
+    age_range: [15, 50]
+    hr: {mean: 105, std: 10, min: 85, max: 135}
+    spo2: {mean: 90, std: 3.5, min: 75, max: 97}
+    sbp: {mean: 125, std: 12, min: 100, max: 155}
+    dbp: {mean: 78, std: 8, min: 60, max: 95}
+
+  diabetic_emergency:
+    age_range: [35, 70]
+    hr: {mean: 100, std: 12, min: 75, max: 135}
+    spo2: {mean: 96, std: 1.5, min: 90, max: 100}
+    sbp: {mean: 110, std: 18, min: 70, max: 155}
+    dbp: {mean: 70, std: 12, min: 40, max: 95}
+
+# Distress event definitions
+distress_events:
+  tachycardia_episode:
+    description: "Sudden sustained heart rate elevation"
+    hr_delta: {min: 30, max: 60}
+    onset_seconds: {min: 10, max: 30}
+    duration_seconds: {min: 60, max: 300}
+    recovery_seconds: {min: 30, max: 120}
+
+  bradycardia_episode:
+    description: "Sudden heart rate drop"
+    hr_delta: {min: -40, max: -20}
+    onset_seconds: {min: 5, max: 15}
+    duration_seconds: {min: 30, max: 180}
+
+  desaturation_event:
+    description: "SpO2 decline indicating respiratory compromise"
+    spo2_delta: {min: -15, max: -5}
+    onset_seconds: {min: 15, max: 60}
+    duration_seconds: {min: 30, max: 240}
+    recovery_seconds: {min: 60, max: 300}
+
+  hypotensive_episode:
+    description: "Blood pressure drop indicating shock"
+    sbp_delta: {min: -40, max: -20}
+    dbp_delta: {min: -25, max: -10}
+    onset_seconds: {min: 30, max: 120}
+    duration_seconds: {min: 60, max: 600}
+
+  gradual_deterioration:
+    description: "Slow multi-vital decline (hardest to detect)"
+    hr_slope_per_min: {min: 0.5, max: 2.0}
+    spo2_slope_per_min: {min: -0.3, max: -0.1}
+    sbp_slope_per_min: {min: -1.0, max: -0.3}
+    duration_minutes: {min: 10, max: 25}
+
+# Critical thresholds (alert boundaries)
+critical_thresholds:
+  hr_critical_low: 40
+  hr_critical_high: 150
+  spo2_critical: 88
+  sbp_critical_low: 70
+  sbp_critical_high: 200
+  map_critical_low: 60   # Mean Arterial Pressure

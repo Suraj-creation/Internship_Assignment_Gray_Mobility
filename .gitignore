@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Byte-compiled
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Models (large binary files - regenerate with `make train`)
+models/*.pkl
+models/*.joblib
+
+# Debug files
+debug_*.py
+test_api_output.txt

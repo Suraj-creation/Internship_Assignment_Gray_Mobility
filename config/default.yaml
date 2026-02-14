@@ -1,0 +1,136 @@
+# ============================================================================
+# Gray Mobility Smart Ambulance — Default Configuration
+# ============================================================================
+# All thresholds and hyperparameters are centralized here for reproducibility
+# and easy tuning. Clinical justifications noted where applicable.
+
+data_generation:
+  sampling_rate_hz: 1              # 1 sample per second (as specified)
+  duration_seconds: 1800           # 30 minutes per patient
+  num_patients: 10
+  random_seed: 42
+
+  # Sensor noise characteristics (realistic for wearable/ambulance sensors)
+  sensor_noise:
+    hr_noise_std: 1.5              # BPM — typical pulse oximeter noise
+    spo2_noise_std: 0.8            # % — typical fingertip sensor noise
+    sbp_noise_std: 3.0             # mmHg — NIBP cuff measurement noise
+    dbp_noise_std: 2.0             # mmHg
+    motion_noise_std: 0.05         # g — accelerometer baseline noise
+
+  # Artifact injection rates
+  artifacts:
+    motion_artifact_prob: 0.08     # Probability per window of motion artifact
+    sensor_dropout_prob: 0.03      # Probability of sensor disconnection
+    dropout_max_duration_s: 15     # Maximum dropout length in seconds
+    baseline_wander_prob: 0.05     # Electrode drift probability
+
+artifact_detection:
+  # Signal Quality Index thresholds
+  sqi_window_seconds: 10
+  sqi_threshold: 0.6              # Below this → signal marked as artifact
+
+  # Hampel filter parameters
+  hampel_window: 11               # Window size (odd number)
+  hampel_threshold: 3.0           # Number of MADs for outlier
+
+  # Motion correlation
+  motion_correlation_lag_max: 3   # Max lag in seconds for cross-correlation
+  motion_correlation_threshold: 0.6  # Correlation above this → motion artifact
+
+  # Physiological plausibility bounds (hard limits)
+  plausibility:
+    hr_min: 20
+    hr_max: 250
+    spo2_min: 40
+    spo2_max: 100
+    sbp_min: 40
+    sbp_max: 300
+    dbp_min: 20
+    dbp_max: 200
+
+  # Gap interpolation
+  max_interpolation_gap_s: 5      # Interpolate gaps shorter than this
+
+anomaly_detection:
+  # Multi-scale windowing
+  windows:
+    acute_seconds: 5              # Sudden events
+    short_term_seconds: 30        # Rapid deterioration
+    medium_term_seconds: 300      # Trending changes (5 min)
+    long_term_seconds: 900        # Baseline drift (15 min)
+
+  # Statistical detector (CUSUM + Z-score)
+  statistical:
+    zscore_threshold: 2.5         # Modified Z-score threshold
+    cusum_drift: 0.75             # CUSUM allowable drift (tuned to reduce FP on stable patients)
+    cusum_threshold: 8.0          # CUSUM decision threshold (requires stronger evidence)
+    cusum_reset_patience: 30      # Samples of near-baseline recovery before CUSUM auto-reset
+    baseline_window: 120          # Initial baseline estimation window in samples
+
+  # Isolation Forest
+  isolation_forest:
+    n_estimators: 100
+    contamination: 0.05           # Expected anomaly fraction
+    random_state: 42
+
+  # Ensemble weights
+  ensemble:
+    statistical_weight: 0.4
+    ml_weight: 0.35
+    trend_weight: 0.25
+
+  # Stability dampening (reduces false positives on stable patients)
+  stability:
+    window_seconds: 120           # Trailing window for stability computation
+    dampening_threshold: 0.7      # Stability above this triggers score dampening
+    min_dampening: 0.3            # Minimum score multiplier when fully stable
+
+  # Absolute critical thresholds (safety net — always trigger regardless of stats)
+  critical_thresholds:
+    hr_low: 40                    # Severe bradycardia
+    hr_high: 150                  # Severe tachycardia
+    spo2_low: 85                  # Severe hypoxemia
+    sbp_low: 70                   # Severe hypotension
+    sbp_high: 220                 # Hypertensive emergency
+
+risk_scoring:
+  # MEWS-inspired component thresholds
+  hr_thresholds: [40, 51, 100, 110, 130]     # Boundaries for score 0-3
+  spo2_thresholds: [91, 92, 94, 96]           # Boundaries for score 0-3
+  sbp_thresholds: [70, 80, 100, 200]          # Boundaries for score 0-3
+
+  # Risk levels
+  levels:
+    green_max: 3
+    amber_max: 6
+    # Above amber_max → RED
+
+  # Confidence thresholds
+  confidence:
+    suppress_below: 0.4           # Suppress alerts below this confidence
+    low_confidence_threshold: 0.6
+    high_confidence_threshold: 0.85
+
+  # Alert cooldown
+  alert_cooldown_seconds: 30      # Min time between same-level alerts
+
+  # Trend scoring
+  trend:
+    slope_mild: 0.02              # Rate of change per second considered mild
+    slope_moderate: 0.05          # Moderate decline
+    slope_severe: 0.1             # Rapid decline
+
+evaluation:
+  # Cost matrix for asymmetric error analysis
+  cost_false_negative: 10.0       # Missed deterioration — catastrophic
+  cost_false_positive: 1.0        # False alarm — costly but tolerable
+
+  # Alert latency
+  max_acceptable_latency_s: 60    # Clinical requirement: alert within 1 min
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  patient_history_max_points: 300  # Max data points kept per patient session
+  log_level: "INFO"

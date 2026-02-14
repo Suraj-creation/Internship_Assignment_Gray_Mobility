@@ -1,0 +1,629 @@
+============================================================
+FAILURE ANALYSIS REPORT
+============================================================
+Total failure cases identified: 77
+
+
+--- FALSE_POSITIVE (44 cases) ---
+
+  [FP_001] False alarm (16s duration)
+    Severity: medium
+    Time: 1034s - 1050s
+    Description: Alert fired for 16s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (14s duration)
+    Severity: medium
+    Time: 525s - 539s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (13s duration)
+    Severity: medium
+    Time: 782s - 795s
+    Description: Alert fired for 13s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (10s duration)
+    Severity: medium
+    Time: 998s - 1008s
+    Description: Alert fired for 10s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (7s duration)
+    Severity: medium
+    Time: 892s - 899s
+    Description: Alert fired for 7s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (19s duration)
+    Severity: medium
+    Time: 812s - 831s
+    Description: Alert fired for 19s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (19s duration)
+    Severity: medium
+    Time: 955s - 974s
+    Description: Alert fired for 19s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (18s duration)
+    Severity: medium
+    Time: 493s - 511s
+    Description: Alert fired for 18s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (13s duration)
+    Severity: medium
+    Time: 388s - 401s
+    Description: Alert fired for 13s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (13s duration)
+    Severity: medium
+    Time: 1735s - 1748s
+    Description: Alert fired for 13s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (25s duration)
+    Severity: medium
+    Time: 399s - 424s
+    Description: Alert fired for 25s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (13s duration)
+    Severity: medium
+    Time: 1035s - 1048s
+    Description: Alert fired for 13s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (12s duration)
+    Severity: medium
+    Time: 655s - 667s
+    Description: Alert fired for 12s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (9s duration)
+    Severity: medium
+    Time: 242s - 251s
+    Description: Alert fired for 9s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (9s duration)
+    Severity: medium
+    Time: 377s - 386s
+    Description: Alert fired for 9s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (3s duration)
+    Severity: medium
+    Time: 272s - 275s
+    Description: Alert fired for 3s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (14s duration)
+    Severity: medium
+    Time: 170s - 184s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (12s duration)
+    Severity: medium
+    Time: 531s - 543s
+    Description: Alert fired for 12s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (11s duration)
+    Severity: medium
+    Time: 432s - 443s
+    Description: Alert fired for 11s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (8s duration)
+    Severity: medium
+    Time: 185s - 193s
+    Description: Alert fired for 8s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (6s duration)
+    Severity: medium
+    Time: 1477s - 1483s
+    Description: Alert fired for 6s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (15s duration)
+    Severity: medium
+    Time: 1322s - 1337s
+    Description: Alert fired for 15s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (15s duration)
+    Severity: medium
+    Time: 1415s - 1430s
+    Description: Alert fired for 15s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (11s duration)
+    Severity: medium
+    Time: 1310s - 1321s
+    Description: Alert fired for 11s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (9s duration)
+    Severity: medium
+    Time: 882s - 891s
+    Description: Alert fired for 9s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (8s duration)
+    Severity: medium
+    Time: 525s - 533s
+    Description: Alert fired for 8s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (23s duration)
+    Severity: medium
+    Time: 1168s - 1191s
+    Description: Alert fired for 23s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (16s duration)
+    Severity: medium
+    Time: 1088s - 1104s
+    Description: Alert fired for 16s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (14s duration)
+    Severity: medium
+    Time: 337s - 351s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (14s duration)
+    Severity: medium
+    Time: 1037s - 1051s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (6s duration)
+    Severity: medium
+    Time: 1105s - 1111s
+    Description: Alert fired for 6s without a real clinical event. Motion level: 0.00.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (4s duration)
+    Severity: medium
+    Time: 189s - 193s
+    Description: Alert fired for 4s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (3s duration)
+    Severity: medium
+    Time: 219s - 222s
+    Description: Alert fired for 3s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (2s duration)
+    Severity: medium
+    Time: 170s - 172s
+    Description: Alert fired for 2s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (15s duration)
+    Severity: medium
+    Time: 752s - 767s
+    Description: Alert fired for 15s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (14s duration)
+    Severity: medium
+    Time: 1022s - 1036s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (11s duration)
+    Severity: medium
+    Time: 1072s - 1083s
+    Description: Alert fired for 11s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (11s duration)
+    Severity: medium
+    Time: 1752s - 1763s
+    Description: Alert fired for 11s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (9s duration)
+    Severity: medium
+    Time: 742s - 751s
+    Description: Alert fired for 9s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_001] False alarm (17s duration)
+    Severity: medium
+    Time: 1358s - 1375s
+    Description: Alert fired for 17s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_002] False alarm (16s duration)
+    Severity: medium
+    Time: 1635s - 1651s
+    Description: Alert fired for 16s without a real clinical event. Motion level: 0.01.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_003] False alarm (14s duration)
+    Severity: medium
+    Time: 957s - 971s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_004] False alarm (14s duration)
+    Severity: medium
+    Time: 1222s - 1236s
+    Description: Alert fired for 14s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+  [FP_005] False alarm (13s duration)
+    Severity: medium
+    Time: 341s - 354s
+    Description: Alert fired for 13s without a real clinical event. Motion level: 0.02.
+    Root Cause: Normal physiological variation exceeded detection thresholds (edge-case vital combination).
+    Improvement: Add patient-specific baseline adaptation or widen normal ranges.
+    Expected Impact: Would reduce false alarm rate by ~20-40%.
+
+--- FALSE_NEGATIVE (23 cases) ---
+
+  [FN_001] Missed event (56s duration)
+    Severity: critical
+    Time: 733s - 789s
+    Description: A 56s event was not detected. Avg anomaly score: 0.30, confidence: 0.97.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (117s duration)
+    Severity: critical
+    Time: 1254s - 1371s
+    Description: A 117s event was not detected. Avg anomaly score: 0.26, confidence: 0.89.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (43s duration)
+    Severity: critical
+    Time: 551s - 594s
+    Description: A 43s event was not detected. Avg anomaly score: 0.30, confidence: 0.94.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (213s duration)
+    Severity: critical
+    Time: 1061s - 1274s
+    Description: A 213s event was not detected. Avg anomaly score: 0.20, confidence: 0.96.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (189s duration)
+    Severity: critical
+    Time: 1611s - 1800s
+    Description: A 189s event was not detected. Avg anomaly score: 0.18, confidence: 0.94.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_003] Missed event (148s duration)
+    Severity: critical
+    Time: 701s - 849s
+    Description: A 148s event was not detected. Avg anomaly score: 0.18, confidence: 0.93.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_004] Missed event (147s duration)
+    Severity: critical
+    Time: 1463s - 1610s
+    Description: A 147s event was not detected. Avg anomaly score: 0.19, confidence: 0.95.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_005] Missed event (146s duration)
+    Severity: critical
+    Time: 903s - 1049s
+    Description: A 146s event was not detected. Avg anomaly score: 0.17, confidence: 0.93.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (28s duration)
+    Severity: high
+    Time: 1128s - 1156s
+    Description: A 28s event was not detected. Avg anomaly score: 0.23, confidence: 0.91.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (64s duration)
+    Severity: critical
+    Time: 845s - 909s
+    Description: A 64s event was not detected. Avg anomaly score: 0.22, confidence: 0.98.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (6s duration)
+    Severity: high
+    Time: 994s - 1000s
+    Description: A 6s event was not detected. Avg anomaly score: 0.30, confidence: 0.96.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_003] Missed event (3s duration)
+    Severity: high
+    Time: 1004s - 1007s
+    Description: A 3s event was not detected. Avg anomaly score: 0.30, confidence: 0.96.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (216s duration)
+    Severity: critical
+    Time: 1584s - 1800s
+    Description: A 216s event was not detected. Avg anomaly score: 0.22, confidence: 0.99.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (136s duration)
+    Severity: critical
+    Time: 1272s - 1408s
+    Description: A 136s event was not detected. Avg anomaly score: 0.21, confidence: 0.97.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_003] Missed event (127s duration)
+    Severity: critical
+    Time: 1112s - 1239s
+    Description: A 127s event was not detected. Avg anomaly score: 0.19, confidence: 0.95.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_004] Missed event (125s duration)
+    Severity: critical
+    Time: 735s - 860s
+    Description: A 125s event was not detected. Avg anomaly score: 0.18, confidence: 0.94.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_005] Missed event (96s duration)
+    Severity: critical
+    Time: 902s - 998s
+    Description: A 96s event was not detected. Avg anomaly score: 0.19, confidence: 0.94.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (30s duration)
+    Severity: high
+    Time: 1232s - 1262s
+    Description: A 30s event was not detected. Avg anomaly score: 0.26, confidence: 0.97.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (27s duration)
+    Severity: high
+    Time: 1354s - 1381s
+    Description: A 27s event was not detected. Avg anomaly score: 0.24, confidence: 0.93.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_003] Missed event (13s duration)
+    Severity: high
+    Time: 1205s - 1218s
+    Description: A 13s event was not detected. Avg anomaly score: 0.21, confidence: 0.98.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_004] Missed event (3s duration)
+    Severity: high
+    Time: 1350s - 1353s
+    Description: A 3s event was not detected. Avg anomaly score: 0.30, confidence: 0.93.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_001] Missed event (85s duration)
+    Severity: critical
+    Time: 688s - 773s
+    Description: A 85s event was not detected. Avg anomaly score: 0.23, confidence: 0.98.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+  [FN_002] Missed event (23s duration)
+    Severity: high
+    Time: 625s - 648s
+    Description: A 23s event was not detected. Avg anomaly score: 0.22, confidence: 0.98.
+    Root Cause: Event was too gradual for current detection window. Vitals changed slowly and stayed within per-sample normal bounds.
+    Improvement: Add longer-term trend detection with cumulative analysis.
+    Expected Impact: Would reduce FN rate by ~15-30% for similar event patterns.
+
+--- LATENCY (10 cases) ---
+
+  [LATE_001] Late detection (192s delay)
+    Severity: high
+    Time: 601s - 795s
+    Description: Event started at t=601s but first detected at t=793s (192s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 192s to ~64s.
+
+  [LATE_007] Late detection (32s delay)
+    Severity: medium
+    Time: 916s - 919s
+    Description: Event started at t=916s but first detected at t=948s (32s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 32s to ~10s.
+
+  [LATE_001] Late detection (170s delay)
+    Severity: high
+    Time: 424s - 647s
+    Description: Event started at t=424s but first detected at t=594s (170s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 170s to ~56s.
+
+  [LATE_002] Late detection (171s delay)
+    Severity: high
+    Time: 1206s - 1385s
+    Description: Event started at t=1206s but first detected at t=1377s (171s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 171s to ~57s.
+
+  [LATE_008] Late detection (34s delay)
+    Severity: medium
+    Time: 254s - 259s
+    Description: Event started at t=254s but first detected at t=288s (34s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 34s to ~11s.
+
+  [LATE_001] Late detection (944s delay)
+    Severity: high
+    Time: 330s - 1800s
+    Description: Event started at t=330s but first detected at t=1274s (944s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 944s to ~314s.
+
+  [LATE_001] Late detection (185s delay)
+    Severity: high
+    Time: 724s - 1037s
+    Description: Event started at t=724s but first detected at t=909s (185s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 185s to ~61s.
+
+  [LATE_001] Late detection (372s delay)
+    Severity: high
+    Time: 225s - 1800s
+    Description: Event started at t=225s but first detected at t=597s (372s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 372s to ~124s.
+
+  [LATE_001] Late detection (179s delay)
+    Severity: high
+    Time: 1083s - 1381s
+    Description: Event started at t=1083s but first detected at t=1262s (179s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 179s to ~59s.
+
+  [LATE_001] Late detection (285s delay)
+    Severity: high
+    Time: 488s - 887s
+    Description: Event started at t=488s but first detected at t=773s (285s late).
+    Root Cause: Detection windowing or ensemble averaging introduced latency.
+    Improvement: Use shorter acute-scale windows or add a rapid-response statistical trigger.
+    Expected Impact: Would reduce detection latency from 285s to ~95s.
+
+============================================================

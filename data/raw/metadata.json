@@ -1,0 +1,234 @@
+{
+  "generator_config": {
+    "seed": 42,
+    "sampling_rate_hz": 1,
+    "duration_seconds": 1800,
+    "num_patients": 10
+  },
+  "patients": {
+    "P001": {
+      "category": "healthy_adult",
+      "age": 26,
+      "description": "Healthy adult, minor injury, stable transport. No clinical events expected. Serves as a control/baseline for false positive analysis.",
+      "labels": {
+        "expected_outcome": "no_alerts"
+      },
+      "events": []
+    },
+    "P002": {
+      "category": "cardiac_patient",
+      "age": 69,
+      "description": "Cardiac history patient experiencing a tachycardia episode at ~10 minutes. Tests acute HR spike detection with secondary SpO2 dip.",
+      "labels": {
+        "expected_outcome": "alert_tachycardia_at_600s"
+      },
+      "events": [
+        {
+          "event_type": "tachycardia_episode",
+          "description": "SVT episode \u2014 HR rises sharply to ~160, SpO2 dips slightly",
+          "start_time_s": 600.0,
+          "end_time_s": 795.0,
+          "start_idx": 600,
+          "end_idx": 795,
+          "vital_deltas": {
+            "hr": 55.0,
+            "spo2": -3.0,
+            "sbp": -10.0
+          },
+          "is_gradual": false
+        }
+      ]
+    },
+    "P003": {
+      "category": "respiratory_distress",
+      "age": 56,
+      "description": "COPD exacerbation patient with SpO2 desaturation at ~7 minutes and again at ~20 minutes. Tests repeated desaturation detection.",
+      "labels": {
+        "expected_outcome": "alert_desaturation_at_420s_and_1200s"
+      },
+      "events": [
+        {
+          "event_type": "desaturation_event",
+          "description": "First desaturation \u2014 SpO2 drops to ~78, HR compensatory rise",
+          "start_time_s": 420.0,
+          "end_time_s": 660.0,
+          "start_idx": 420,
+          "end_idx": 660,
+          "vital_deltas": {
+            "spo2": -12.0,
+            "hr": 20.0
+          },
+          "is_gradual": false
+        },
+        {
+          "event_type": "desaturation_event",
+          "description": "Second desaturation \u2014 recurrence, slower onset",
+          "start_time_s": 1200.0,
+          "end_time_s": 1395.0,
+          "start_idx": 1200,
+          "end_idx": 1395,
+          "vital_deltas": {
+            "spo2": -8.0,
+            "hr": 15.0
+          },
+          "is_gradual": false
+        }
+      ]
+    },
+    "P004": {
+      "category": "trauma_patient",
+      "age": 35,
+      "description": "Trauma patient with gradual hemorrhagic shock starting at ~5 min. HR slowly rises, BP slowly drops over 20 minutes. Tests trend detection.",
+      "labels": {
+        "expected_outcome": "alert_gradual_deterioration_from_300s"
+      },
+      "events": [
+        {
+          "event_type": "gradual_deterioration",
+          "description": "Class II hemorrhage \u2014 compensatory tachycardia, falling BP",
+          "start_time_s": 300.0,
+          "end_time_s": 1500.0,
+          "start_idx": 300,
+          "end_idx": 1500,
+          "vital_deltas": {
+            "hr": 35.0,
+            "sbp": -30.0,
+            "dbp": -20.0,
+            "spo2": -4.0
+          },
+          "is_gradual": true
+        }
+      ]
+    },
+    "P005": {
+      "category": "elderly_stable",
+      "age": 73,
+      "description": "Elderly patient with naturally low HR (~55) and high BP (~150/85). Tests whether the system correctly avoids false bradycardia/hypertension alerts.",
+      "labels": {
+        "expected_outcome": "no_alerts_despite_unusual_baseline"
+      },
+      "events": []
+    },
+    "P006": {
+      "category": "pediatric",
+      "age": 10,
+      "description": "Pediatric patient with febrile seizure at ~15 min. HR spikes dramatically, SpO2 drops from breath-holding. Tests pediatric-range detection with high motion artifacts.",
+      "labels": {
+        "expected_outcome": "alert_seizure_at_900s"
+      },
+      "events": [
+        {
+          "event_type": "seizure_episode",
+          "description": "Febrile seizure \u2014 extreme HR, SpO2 drop, massive motion",
+          "start_time_s": 900.0,
+          "end_time_s": 1175.0,
+          "start_idx": 900,
+          "end_idx": 1175,
+          "vital_deltas": {
+            "hr": 40.0,
+            "spo2": -10.0,
+            "sbp": 15.0
+          },
+          "is_gradual": false
+        }
+      ]
+    },
+    "P007": {
+      "category": "hypertensive_crisis",
+      "age": 47,
+      "description": "Patient with hypertensive emergency, BP already elevated at baseline. Experiences BP surge at ~12 minutes. Tests high-BP anomaly detection.",
+      "labels": {
+        "expected_outcome": "alert_hypertensive_crisis_at_720s"
+      },
+      "events": [
+        {
+          "event_type": "hypertensive_surge",
+          "description": "Acute hypertensive crisis \u2014 SBP >220, headache onset",
+          "start_time_s": 720.0,
+          "end_time_s": 1050.0,
+          "start_idx": 720,
+          "end_idx": 1050,
+          "vital_deltas": {
+            "sbp": 45.0,
+            "dbp": 25.0,
+            "hr": 15.0
+          },
+          "is_gradual": false
+        }
+      ]
+    },
+    "P008": {
+      "category": "sepsis_patient",
+      "age": 57,
+      "description": "Sepsis patient with progressive multi-organ decline. All vitals deteriorate slowly from ~3 min. The hardest detection challenge \u2014 gradual, multi-signal.",
+      "labels": {
+        "expected_outcome": "alert_gradual_multi_vital_decline_from_180s"
+      },
+      "events": [
+        {
+          "event_type": "gradual_deterioration",
+          "description": "Septic shock progression \u2014 all vitals worsen slowly",
+          "start_time_s": 180.0,
+          "end_time_s": 1680.0,
+          "start_idx": 180,
+          "end_idx": 1680,
+          "vital_deltas": {
+            "hr": 30.0,
+            "spo2": -10.0,
+            "sbp": -25.0,
+            "dbp": -15.0
+          },
+          "is_gradual": true
+        }
+      ]
+    },
+    "P009": {
+      "category": "asthma_exacerbation",
+      "age": 22,
+      "description": "Asthma patient on rough road transport. Heavy motion artifacts throughout, with a real bronchospasm at ~18 min. Tests artifact vs real event discrimination.",
+      "labels": {
+        "expected_outcome": "alert_bronchospasm_at_1080s_suppress_motion_artifacts"
+      },
+      "events": [
+        {
+          "event_type": "bronchospasm",
+          "description": "Acute bronchospasm \u2014 SpO2 drops, HR rises, distinct from motion artifacts",
+          "start_time_s": 1080.0,
+          "end_time_s": 1400.0,
+          "start_idx": 1080,
+          "end_idx": 1400,
+          "vital_deltas": {
+            "spo2": -14.0,
+            "hr": 25.0,
+            "sbp": 10.0
+          },
+          "is_gradual": false
+        }
+      ]
+    },
+    "P010": {
+      "category": "diabetic_emergency",
+      "age": 38,
+      "description": "Diabetic patient with insulin shock at ~8 min. Bradycardia + hypotension + diaphoresis (simulated via motion). Tests low-HR + low-BP combined detection.",
+      "labels": {
+        "expected_outcome": "alert_bradycardia_hypotension_at_480s"
+      },
+      "events": [
+        {
+          "event_type": "bradycardia_hypotension",
+          "description": "Insulin shock \u2014 HR drops, BP drops, tremor artifacts",
+          "start_time_s": 480.0,
+          "end_time_s": 900.0,
+          "start_idx": 480,
+          "end_idx": 900,
+          "vital_deltas": {
+            "hr": -30.0,
+            "sbp": -25.0,
+            "dbp": -15.0
+          },
+          "is_gradual": false
+        }
+      ]
+    }
+  }
+}
