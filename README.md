@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Smart Ambulance Vital Sign Monitoring project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Ambulance telemetry instrument highlighting a simulated pulse alert" width="220">
 </p>
 
 <h1 align="center">Smart Ambulance Vital Sign Monitoring</h1>
